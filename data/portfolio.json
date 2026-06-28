@@ -139,8 +139,8 @@
       "demo_url": null,
       "image": null,
       "context": {
-        "fr": "Projet commun réalisé pendant ma formation Jedha. Sur le fond, la logique de classifier et filtrer l'information heurtait clairement mes valeurs en matière de liberté d'expression — je n'aurais pas choisi ce sujet seul. Mais sur la forme, c'est celui qui m'a le plus fait progresser en MLOps : orchestration Airflow, pipeline de bout en bout, dashboard et monitoring du drift.",
-        "en": "A group project completed during my Jedha training. On substance, the logic of classifying and filtering information clearly clashed with my values around freedom of expression — I wouldn't have chosen this topic on my own. But technically, it's the one that helped me grow the most in MLOps: Airflow orchestration, end-to-end pipeline, dashboard, and drift monitoring."
+        "fr": "Projet commun réalisé pendant ma formation Jedha. Le projet qui m'a le plus fait progresser en MLOps : orchestration Airflow, pipeline de bout en bout, dashboard et monitoring du drift.",
+        "en": "A group project completed during my Jedha training. Technically, this project helped me grow the most in MLOps: Airflow orchestration, end-to-end pipeline, dashboard, and drift monitoring."
       }
     },
     {
@@ -159,8 +159,8 @@
       "demo_url": null,
       "image": null,
       "context": {
-        "fr": "Projet personnel né de ma pratique des échecs : je voulais une app qui respecte l'utilisateur, sans streaks ni pression. C'est aussi mon terrain d'apprentissage Android natif — Kotlin, Compose, architecture modulaire — loin du rush des features.",
-        "en": "A personal project born from my chess practice: I wanted an app that respects the user, with no streaks or pressure. It's also my playground for native Android — Kotlin, Compose, modular architecture — away from the feature rush."
+        "fr": "Projet personnel né de ma pratique des échecs depuis tout petit : je voulais une app qui respecte l'utilisateur, sans streaks ni pression. C'est aussi mon terrain d'apprentissage Android natif — Kotlin, Compose, architecture modulaire — loin du rush des features.",
+        "en": "A personal project born from my chess practice since my young age : I wanted an app that respects the user, with no streaks or pressure. It's also my playground for native Android — Kotlin, Compose, modular architecture — away from the feature rush."
       }
     },
 
@@ -180,8 +180,8 @@
       "demo_url": null,
       "image": null,
       "context": {
-        "fr": "Suite à un refus pour la formation Jedha, j’ai développé mon premier pipeline data end-to-end. J’y ai appris à raisonner en flux complet (ingestion, qualité des données, transformations SQL/Python) et à anticiper les problématiques de volumétrie. Ce projet a convaincu l’équipe de Jedha de m’accepter.",
-        "en": "After being rejected from the Jedha training program, I built my first true end-to-end data pipeline. This project taught me to reason in full data flows — from ingestion and data quality to SQL/Python transformations — while anticipating the challenges that come with growing data volumes. It was this work that eventually convinced the Jedha team to accept me."
+        "fr": "Ce projet a convaincu l’équipe de Jedha de m’accepter. J’ai développé mon premier pipeline data end-to-end. J’y ai appris à raisonner en flux complet (ingestion, qualité des données, transformations SQL/Python) et à anticiper les problématiques de volumétrie.",
+        "en": "It was this work that convinced the Jedha team to accept me. I built my first true end-to-end data pipeline. This project taught me to reason in full data flows — from ingestion and data quality to SQL/Python transformations — while anticipating the challenges that come with growing data volumes."
       }
     },
     {
