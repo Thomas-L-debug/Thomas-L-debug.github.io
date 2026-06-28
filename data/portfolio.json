@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "siteTitle": {
+      "fr": "Thomas Loriot — Tech Lead IA & MLOps",
+      "en": "Thomas Loriot — AI Tech Lead & MLOps"
+    }
+  },
+  "profile": {
+    "name": "Thomas Loriot",
+    "title": {
+      "fr": "Tech Lead IA & MLOps",
+      "en": "AI Tech Lead & MLOps"
+    },
+    "tagline": {
+      "fr": "J'industrialise des solutions d'intelligence artificielle sur des architectures MLOps scalables.",
+      "en": "I industrialize AI solutions on scalable MLOps architectures."
+    },
+    "photo": "assets/images/photo-pro.jpg",
+    "cv": "assets/pdf/cv.pdf",
+    "email": "thomas.loriot@hotmail.com",
+    "github": "https://github.com/Thomas-L-debug",
+    "linkedin": "https://www.linkedin.com/in/thomas-loriot-308424390/"
+  },
+  "about": {
+    "fr": "Après une période dédiée à l'accompagnement de mes parents pour raisons de santé, je suis revenu à ma vocation : l'industrialisation de solutions d'intelligence artificielle. Tech Lead IA chez Eclaire, je pilote des architectures MLOps scalables sur Kubernetes, AWS et Airflow. Ingénieur informatique diplômé de l'UTT (2015–2022), je complète actuellement la certification Data Scientist Lead chez Jedha (RNCP 38777).",
+    "en": "After a period dedicated to supporting my parents for health reasons, I returned to my core focus: industrializing artificial intelligence solutions. As AI Tech Lead at Eclaire, I design scalable MLOps architectures on Kubernetes, AWS, and Airflow. Computer science engineering graduate from UTT (2015–2022), I am currently completing the Data Scientist Lead certification at Jedha (RNCP 38777)."
+  },
+  "experience": [
+    {
+      "id": "eclaire",
+      "role": { "fr": "Tech Lead IA", "en": "AI Tech Lead" },
+      "company": "Eclaire",
+      "location": { "fr": "Paris", "en": "Paris" },
+      "period": { "fr": "Mars 2026 – Aujourd'hui", "en": "Mar 2026 – Present" },
+      "description": {
+        "fr": "Pilotage d'architectures MLOps scalables sur Kubernetes, AWS et Airflow. Conception et industrialisation de solutions d'intelligence artificielle en production (NDA signé).",
+        "en": "Leading scalable MLOps architectures on Kubernetes, AWS, and Airflow. Designing and industrializing AI solutions in production (NDA signed)."
+      },
+      "stack": ["Docker", "Kubernetes", "AWS", "MLflow", "Airflow", "GitHub Actions", "Python", "SQL"]
+    },
+    {
+      "id": "gite",
+      "role": { "fr": "Gestionnaire d'établissement", "en": "Establishment Manager" },
+      "company": "Gîte familial — Auxerre",
+      "location": { "fr": "Auxerre", "en": "Auxerre" },
+      "period": { "fr": "Mars 2022 – Mars 2026", "en": "Mar 2022 – Mar 2026" },
+      "description": {
+        "fr": "Management opérationnel complet d'un établissement accueillant jusqu'à 14 personnes : réservations, accueil clients, maintenance et comptabilité.",
+        "en": "Full operational management of a guest house hosting up to 14 people: reservations, guest reception, maintenance, and accounting."
+      },
+      "stack": []
+    },
+    {
+      "id": "exide",
+      "role": { "fr": "Stage ingénieur informatique", "en": "IT Engineering Intern" },
+      "company": "Exide Group",
+      "location": { "fr": "Büdingen, Allemagne", "en": "Büdingen, Germany" },
+      "period": { "fr": "Sept. 2021 – Mars 2022", "en": "Sep 2021 – Mar 2022" },
+      "description": {
+        "fr": "Responsable de la numérisation du contrôle qualité sur une ligne de production de batteries au plomb.",
+        "en": "Led the digitization of quality control on a lead-acid battery production line."
+      },
+      "stack": []
+    },
+    {
+      "id": "legalife",
+      "role": { "fr": "Stage développeur fullstack", "en": "Fullstack Developer Intern" },
+      "company": "LegaLife",
+      "location": { "fr": "Paris", "en": "Paris" },
+      "period": { "fr": "Janv. 2019 – Juin 2019", "en": "Jan 2019 – Jun 2019" },
+      "description": {
+        "fr": "Développement de nouvelles fonctionnalités sur une plateforme SaaS de signature et de suivi d'acquisitions immobilières. Participation au cycle complet de développement (front & back) au sein d'une équipe agile.",
+        "en": "Developed new features on a SaaS platform for e-signatures and real estate acquisition tracking. Contributed to the full development cycle (front & back) within an agile team."
+      },
+      "stack": ["JavaScript", "Fullstack", "SaaS"]
+    }
+  ],
+  "education": [
+    {
+      "id": "jedha",
+      "degree": { "fr": "Data Scientist Lead", "en": "Data Scientist Lead" },
+      "school": "Jedha",
+      "location": { "fr": "Paris", "en": "Paris" },
+      "period": { "fr": "2026", "en": "2026" },
+      "description": {
+        "fr": "Programme Lead Data Science & Engineering : machine learning avancé, pipelines MLOps, déploiement cloud et bonnes pratiques de production. Certification RNCP 38777 (en cours).",
+        "en": "Lead Data Science & Engineering program: advanced machine learning, MLOps pipelines, cloud deployment, and production best practices. RNCP 38777 certification (in progress)."
+      },
+      "stack": ["Python", "MLOps", "Machine Learning", "Docker", "AWS"]
+    },
+    {
+      "id": "utt",
+      "degree": {
+        "fr": "Diplôme d'ingénieur — Informatique et systèmes d'information",
+        "en": "Engineering degree — Computer Science & Information Systems"
+      },
+      "school": "Université de Technologie de Troyes (UTT)",
+      "location": { "fr": "Troyes", "en": "Troyes" },
+      "period": { "fr": "2015 – 2022", "en": "2015 – 2022" },
+      "description": {
+        "fr": "Formation d'ingénieur généraliste en informatique : développement logiciel, architecture des systèmes d'information et gestion de projets techniques.",
+        "en": "Generalist computer science engineering degree: software development, information systems architecture, and technical project management."
+      },
+      "stack": []
+    }
+  ],
+  "skills": [
+    {
+      "category": { "fr": "Data & ML", "en": "Data & ML" },
+      "items": ["Python", "SQL", "Machine Learning", "MLOps", "MLflow"]
+    },
+    {
+      "category": { "fr": "Infrastructure & Cloud", "en": "Infrastructure & Cloud" },
+      "items": ["Docker", "Kubernetes", "AWS", "S3", "EC2", "EKS", "Airflow"]
+    },
+    {
+      "category": { "fr": "Développement & CI/CD", "en": "Development & CI/CD" },
+      "items": ["JavaScript", "CI/CD", "GitHub Actions", "Flutter", "Git"]
+    },
+    {
+      "category": { "fr": "Langues", "en": "Languages" },
+      "items": ["Français (natif)", "Anglais (courant)", "Allemand (courant)"]
+    }
+  ],
+  "projects": [
+    {
+      "id": "fake-news-pipeline",
+      "featured": true,
+      "title": {
+        "fr": "Fake News Pipeline — Climat",
+        "en": "Fake News Pipeline — Climate"
+      },
+      "summary": {
+        "fr": "Pipeline MLOps de détection de fake news sur le climat : ingestion via Airflow, classification ML, dashboard Streamlit et monitoring de drift avec Evidently.",
+        "en": "MLOps pipeline for climate fake news detection: Airflow ingestion, ML classification, Streamlit dashboard, and Evidently drift monitoring."
+      },
+      "stack": ["Python", "Airflow", "PostgreSQL", "Streamlit", "Evidently", "Docker", "GitHub Actions"],
+      "repo_url": "https://github.com/Olivier-52/fake-news-pipeline",
+      "demo_url": null,
+      "image": null,
+      "context": {
+        "fr": "Projet commun réalisé pendant ma formation Jedha. Sur le fond, la logique de classifier et filtrer l'information heurtait clairement mes valeurs en matière de liberté d'expression — je n'aurais pas choisi ce sujet seul. Mais sur la forme, c'est celui qui m'a le plus fait progresser en MLOps : orchestration Airflow, pipeline de bout en bout, dashboard et monitoring du drift.",
+        "en": "A group project completed during my Jedha training. On substance, the logic of classifying and filtering information clearly clashed with my values around freedom of expression — I wouldn't have chosen this topic on my own. But technically, it's the one that helped me grow the most in MLOps: Airflow orchestration, end-to-end pipeline, dashboard, and drift monitoring."
+      }
+    },
+    {
+      "id": "blindfold-chess-trainer",
+      "featured": true,
+      "title": {
+        "fr": "Blindfold Chess Trainer",
+        "en": "Blindfold Chess Trainer"
+      },
+      "summary": {
+        "fr": "Application Android (Kotlin + Jetpack Compose) pour s'entraîner aux échecs à l'aveugle — drills de visualisation mentale, interface calme sans gamification addictive.",
+        "en": "Android app (Kotlin + Jetpack Compose) to train blindfold chess — mental visualization drills, calm UI without addictive gamification."
+      },
+      "stack": ["Kotlin", "Jetpack Compose", "Android", "chesslib", "GitHub Actions"],
+      "repo_url": "https://github.com/Thomas-L-debug/blindfold-chess-trainer",
+      "demo_url": null,
+      "image": null,
+      "context": {
+        "fr": "Projet personnel né de ma pratique des échecs : je voulais une app qui respecte l'utilisateur, sans streaks ni pression. C'est aussi mon terrain d'apprentissage Android natif — Kotlin, Compose, architecture modulaire — loin du rush des features.",
+        "en": "A personal project born from my chess practice: I wanted an app that respects the user, with no streaks or pressure. It's also my playground for native Android — Kotlin, Compose, modular architecture — away from the feature rush."
+      }
+    },
+
+    {
+      "id": "uber-pipeline",
+      "featured": true,
+      "title": {
+        "fr": "Pipeline Uber / NYC Taxi",
+        "en": "Uber / NYC Taxi Pipeline"
+      },
+      "summary": {
+        "fr": "Pipeline Data Engineer d'ingestion et de traitement de données Uber et NYC Taxi — collecte, transformation et orchestration de flux à grande échelle.",
+        "en": "Data engineering pipeline for ingesting and processing Uber and NYC Taxi data — collection, transformation, and large-scale flow orchestration."
+      },
+      "stack": ["Python", "SQL", "ETL", "Data Engineering"],
+      "repo_url": "https://github.com/Thomas-L-debug/uber-pipeline-paris-7jours",
+      "demo_url": null,
+      "image": null,
+      "context": {
+        "fr": "Suite à un refus pour la formation Jedha, j’ai développé mon premier pipeline data end-to-end. J’y ai appris à raisonner en flux complet (ingestion, qualité des données, transformations SQL/Python) et à anticiper les problématiques de volumétrie. Ce projet a convaincu l’équipe de Jedha de m’accepter.",
+        "en": "After being rejected from the Jedha training program, I built my first true end-to-end data pipeline. This project taught me to reason in full data flows — from ingestion and data quality to SQL/Python transformations — while anticipating the challenges that come with growing data volumes. It was this work that eventually convinced the Jedha team to accept me."
+      }
+    },
+    {
+      "id": "local-airflow",
+      "featured": true,
+      "title": {
+        "fr": "Local Airflow Server",
+        "en": "Local Airflow Server"
+      },
+      "summary": {
+        "fr": "Serveur Airflow local avec déclenchement automatique d'entraînements sur une VM EC2 distante — orchestration MLOps de bout en bout.",
+        "en": "Local Airflow server with automatic remote EC2 training triggers — end-to-end MLOps orchestration."
+      },
+      "stack": ["Airflow", "AWS", "EC2", "MLOps", "CI/CD"],
+      "repo_url": "https://github.com/Thomas-L-debug/local-airflow-server",
+      "demo_url": null,
+      "image": null,
+      "context": {
+        "fr": "Le chaînon manquant entre mon laptop et le cloud : orchestrer localement tout en déléguant le calcul lourd à une VM distante. Un setup pragmatique pour prototyper du MLOps sans tout déployer d'emblée sur AWS.",
+        "en": "The missing link between my laptop and the cloud: orchestrate locally while offloading heavy compute to a remote VM. A pragmatic setup for prototyping MLOps without deploying everything to AWS upfront."
+      }
+    },
+
+    {
+      "id": "essais-en-clair",
+      "featured": false,
+      "title": {
+        "fr": "Essais en Clair — Tests",
+        "en": "Essais en Clair — Testing"
+      },
+      "summary": {
+        "fr": "Projet de test utilisateur pour recueillir les retours des premiers testeurs sur une application web.",
+        "en": "User testing project to gather feedback from early testers on a web application."
+      },
+      "stack": ["HTML", "Web"],
+      "repo_url": "https://github.com/Thomas-L-debug/essais-en-clair-test",
+      "demo_url": null,
+      "image": null,
+      "context": {
+        "fr": "Mettre un prototype devant de vrais utilisateurs m'a rappelé que la technique ne vaut rien sans retour terrain. Ce projet, c'est l'écoute avant l'itération.",
+        "en": "Putting a prototype in front of real users reminded me that tech is worthless without field feedback. This project is about listening before iterating."
+      }
+    },
+    {
+      "id": "doordash-copycat",
+      "featured": false,
+      "title": {
+        "fr": "Doordash Copycat API",
+        "en": "Doordash Copycat API"
+      },
+      "summary": {
+        "fr": "Réplique simplifiée de l'API Doordash pour les exercices Jedha.",
+        "en": "Simplified Doordash API replica for Jedha exercises."
+      },
+      "stack": ["Python", "API"],
+      "repo_url": "https://github.com/Thomas-L-debug/doordash-copycat",
+      "demo_url": null,
+      "image": null,
+      "context": {
+        "fr": "Exercice pédagogique pour comprendre l'architecture d'une API de livraison à grande échelle. Utile pour déconstruire un système complexe en briques simples.",
+        "en": "A learning exercise to understand the architecture of a large-scale delivery API. Useful for breaking a complex system into simple building blocks."
+      }
+    }
+  ],
+  "nav": {
+    "about": { "fr": "À propos", "en": "About" },
+    "experience": { "fr": "Expérience", "en": "Experience" },
+    "education": { "fr": "Formation", "en": "Education" },
+    "skills": { "fr": "Compétences", "en": "Skills" },
+    "projects": { "fr": "Projets", "en": "Projects" },
+    "contact": { "fr": "Contact", "en": "Contact" }
+  },
+  "labels": {
+    "downloadCv": { "fr": "Télécharger le CV", "en": "Download CV" },
+    "viewGithub": { "fr": "Voir GitHub", "en": "View GitHub" },
+    "repo": { "fr": "Code source", "en": "Source code" },
+    "demo": { "fr": "Démo", "en": "Demo" },
+    "context": { "fr": "Mon regard", "en": "My take" },
+    "email": { "fr": "Email", "en": "Email" },
+    "linkedinProfile": { "fr": "Profil LinkedIn", "en": "LinkedIn profile" },
+    "rights": { "fr": "Tous droits réservés.", "en": "All rights reserved." }
+  }
+}
