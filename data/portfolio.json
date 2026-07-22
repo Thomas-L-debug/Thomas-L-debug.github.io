@@ -8,12 +8,12 @@
   "profile": {
     "name": "Thomas Loriot",
     "title": {
-      "fr": "Tech Lead IA & MLOps",
-      "en": "AI Tech Lead & MLOps"
+      "fr": "Ingénieur développeur Fullstack",
+      "en": "Computer science engineer, Fullstack developer"
     },
     "tagline": {
-      "fr": "J'industrialise des solutions d'intelligence artificielle sur des architectures MLOps scalables.",
-      "en": "I industrialize AI solutions on scalable MLOps architectures."
+      "fr": "Ingénieur développeur Fullstack trilingue (FR/EN/DE) — je conçois et développe des applications web de bout en bout.",
+      "en": "Trilingual (FR/EN/DE) Fullstack developer — I design and build end-to-end web applications."
     },
     "photo": "assets/images/photo-pro.jpg",
     "cv": "assets/pdf/cv.pdf",
@@ -22,52 +22,52 @@
     "linkedin": "https://www.linkedin.com/in/thomas-loriot-308424390/"
   },
   "about": {
-    "fr": "Après une période dédiée à l'accompagnement de mes parents pour raisons de santé, je suis revenu à ma vocation : l'industrialisation de solutions d'intelligence artificielle. Tech Lead IA chez Eclaire, je pilote des architectures MLOps scalables sur Kubernetes, AWS et Airflow. Ingénieur informatique diplômé de l'UTT (2015–2022), je complète actuellement la certification Data Scientist Lead chez Jedha (RNCP 38777).",
-    "en": "After a period dedicated to supporting my parents for health reasons, I returned to my core focus: industrializing artificial intelligence solutions. As AI Tech Lead at Eclaire, I design scalable MLOps architectures on Kubernetes, AWS, and Airflow. Computer science engineering graduate from UTT (2015–2022), I am currently completing the Data Scientist Lead certification at Jedha (RNCP 38777)."
+    "fr": "Ingénieur IT avec 3 ans d'expérience, diplômé de l'UTT (2015–2022). J'ai développé pendant 3 ans, à la tête d'un établissement familial, des compétences solides en gestion de projet, management d'équipe et relation client. Fort esprit pédagogique, j'ai aussi formé des équipes techniques et opérationnelles à de nouveaux outils. Je recherche aujourd'hui un poste de développeur Fullstack à Paris.",
+    "en": "IT engineer with 3 years of experience, graduate of UTT (2015–2022). Over 3 years running a family establishment, I built strong skills in project management, team leadership, and client relations. With a strong pedagogical mindset, I've also trained technical and operational teams on new tools. I'm now looking for a Fullstack Developer position in Paris."
   },
   "experience": [
     {
       "id": "eclaire",
-      "role": { "fr": "Tech Lead IA", "en": "AI Tech Lead" },
-      "company": "Eclaire",
+      "role": { "fr": "Consultant Tech Lead IA", "en": "AI Tech Lead Consultant" },
+      "company": "Eclaire (startup)",
       "location": { "fr": "Paris", "en": "Paris" },
-      "period": { "fr": "Mars 2026 – Aujourd'hui", "en": "Mar 2026 – Present" },
+      "period": { "fr": "Depuis 2026 (freelance)", "en": "Since 2026 (freelance)" },
       "description": {
-        "fr": "Pilotage d'architectures MLOps scalables sur Kubernetes, AWS et Airflow. Conception et industrialisation de solutions d'intelligence artificielle en production (NDA signé).",
-        "en": "Leading scalable MLOps architectures on Kubernetes, AWS, and Airflow. Designing and industrializing AI solutions in production (NDA signed)."
+        "fr": "Conception et industrialisation de solutions d'intelligence artificielle en production (NDA signé), pour une application fullstack multiplateforme développée avec Flutter qui simplifie l'accès à de grandes quantités de données publiques. Backend Dart (Shelf) et base PostgreSQL : les données sont collectées via API, enrichies par un modèle de langage local (Ollama sur GPU), puis rendues disponibles via une interface moderne et responsive. Ensemble containerisé avec Docker et géré via des outils de développement modernes (Makefile, GitHub Actions, Airflow).",
+        "en": "Designing and industrializing AI solutions in production (NDA signed), for a cross-platform fullstack app built with Flutter that simplifies access to large volumes of public data. Dart (Shelf) backend and PostgreSQL database: data is collected via API, enriched by a local LLM (Ollama on GPU), then served through a modern, responsive interface. The whole stack is containerized with Docker and managed with modern dev tooling (Makefile, GitHub Actions, Airflow)."
       },
-      "stack": ["Docker", "Kubernetes", "AWS", "MLflow", "Airflow", "GitHub Actions", "Python", "SQL"]
+      "stack": ["Flutter", "Dart", "PostgreSQL", "Ollama", "Docker", "Airflow", "GitHub Actions", "Makefile"]
     },
     {
       "id": "gite",
       "role": { "fr": "Gestionnaire d'établissement", "en": "Establishment Manager" },
       "company": "Gîte familial — Auxerre",
       "location": { "fr": "Auxerre", "en": "Auxerre" },
-      "period": { "fr": "Mars 2022 – Mars 2026", "en": "Mar 2022 – Mar 2026" },
+      "period": { "fr": "2022 – 2025", "en": "2022 – 2025" },
       "description": {
-        "fr": "Management opérationnel complet d'un établissement accueillant jusqu'à 14 personnes : réservations, accueil clients, maintenance et comptabilité.",
-        "en": "Full operational management of a guest house hosting up to 14 people: reservations, guest reception, maintenance, and accounting."
+        "fr": "Management opérationnel complet d'un établissement accueillant jusqu'à 14 personnes : réservations, accueil clients, maintenance et comptabilité. Recrutement, formation et supervision de 2 freelances. Gestion du projet de rénovation de la piscine : cahier des charges, sélection et pilotage du prestataire, réception des travaux.",
+        "en": "Full operational management of a guest house hosting up to 14 people: reservations, guest reception, maintenance, and accounting. Recruited, trained, and supervised 2 freelancers. Managed the pool renovation project: specifications, contractor selection and oversight, and work acceptance."
       },
       "stack": []
     },
     {
       "id": "exide",
-      "role": { "fr": "Stage ingénieur informatique", "en": "IT Engineering Intern" },
+      "role": { "fr": "Ingénieur informatique", "en": "IT Engineer" },
       "company": "Exide Group",
       "location": { "fr": "Büdingen, Allemagne", "en": "Büdingen, Germany" },
-      "period": { "fr": "Sept. 2021 – Mars 2022", "en": "Sep 2021 – Mar 2022" },
+      "period": { "fr": "2021 – 2022", "en": "2021 – 2022" },
       "description": {
-        "fr": "Responsable de la numérisation du contrôle qualité sur une ligne de production de batteries au plomb.",
-        "en": "Led the digitization of quality control on a lead-acid battery production line."
+        "fr": "Pilotage de la numérisation du contrôle qualité sur une ligne de production de batteries au plomb. Collaboration avec les responsables de production pour intégrer leurs processus de contrôle qualité dans un logiciel interne, et formation des opérateurs à l'utilisation du nouvel outil digital.",
+        "en": "Led the digitization of quality control on a lead-acid battery production line. Worked with production managers to integrate their quality control processes into an internal software tool, and trained operators on the new digital tool."
       },
       "stack": []
     },
     {
       "id": "legalife",
-      "role": { "fr": "Stage développeur fullstack", "en": "Fullstack Developer Intern" },
+      "role": { "fr": "Développeur fullstack", "en": "Fullstack Developer" },
       "company": "LegaLife",
       "location": { "fr": "Paris", "en": "Paris" },
-      "period": { "fr": "Janv. 2019 – Juin 2019", "en": "Jan 2019 – Jun 2019" },
+      "period": { "fr": "2019", "en": "2019" },
       "description": {
         "fr": "Développement de nouvelles fonctionnalités sur une plateforme SaaS de signature et de suivi d'acquisitions immobilières. Participation au cycle complet de développement (front & back) au sein d'une équipe agile.",
         "en": "Developed new features on a SaaS platform for e-signatures and real estate acquisition tracking. Contributed to the full development cycle (front & back) within an agile team."
@@ -86,7 +86,7 @@
         "fr": "Programme Lead Data Science & Engineering : machine learning avancé, pipelines MLOps, déploiement cloud et bonnes pratiques de production. Certification RNCP 38777 (en cours).",
         "en": "Lead Data Science & Engineering program: advanced machine learning, MLOps pipelines, cloud deployment, and production best practices. RNCP 38777 certification (in progress)."
       },
-      "stack": ["Python", "MLOps", "Machine Learning", "Docker", "AWS"]
+      "stack": ["Python", "MLOps", "Machine Learning", "Docker", "Kubernetes", "CI/CD", "AWS"]
     },
     {
       "id": "utt",
@@ -107,19 +107,27 @@
   "skills": [
     {
       "category": { "fr": "Data & ML", "en": "Data & ML" },
-      "items": ["Python", "SQL", "Machine Learning", "MLOps", "MLflow"]
+      "items": ["Python", "SQL", "pandas", "PyTorch", "Machine Learning", "MLOps", "MLflow"]
     },
     {
       "category": { "fr": "Infrastructure & Cloud", "en": "Infrastructure & Cloud" },
-      "items": ["Docker", "Kubernetes", "AWS", "S3", "EC2", "EKS", "Airflow"]
+      "items": ["Docker", "Kubernetes", "AWS", "S3", "EC2", "EKS", "Helm", "Airflow"]
+    },
+    {
+      "category": { "fr": "Frontend", "en": "Frontend" },
+      "items": ["React", "Vue.js", "HTML/CSS"]
     },
     {
       "category": { "fr": "Développement & CI/CD", "en": "Development & CI/CD" },
-      "items": ["JavaScript", "CI/CD", "GitHub Actions", "Flutter", "Git"]
+      "items": ["JavaScript", "Java", "PHP", "CI/CD", "GitHub Actions", "Flutter", "Git"]
+    },
+    {
+      "category": { "fr": "Outils & Méthodes", "en": "Tools & Methods" },
+      "items": ["Linux", "Agile/Scrum"]
     },
     {
       "category": { "fr": "Langues", "en": "Languages" },
-      "items": ["Français (natif)", "Anglais (courant)", "Allemand (courant)"]
+      "items": ["Français (natif)", "Allemand (natif)", "Anglais (bilingue)"]
     }
   ],
   "projects": [
