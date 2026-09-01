@@ -132,6 +132,27 @@
   ],
   "projects": [
     {
+      "id": "fraud-detection",
+      "featured": true,
+      "title": {
+        "fr": "Détection de fraude en temps réel",
+        "en": "Real-time fraud detection"
+      },
+      "summary": {
+        "fr": "Pipeline MLOps de scoring de paiements : Airflow orchestre un DAG à la minute, un modèle XGBoost (champion MLflow, entraînement distribué optionnel avec Ray / KubeRay sur Minikube) score les transactions, PostgreSQL stocke les alertes et Streamlit les affiche en live. Stack dockerisée de bout en bout.",
+        "en": "MLOps payment-scoring pipeline: Airflow runs a DAG every minute, an XGBoost model (MLflow champion, optional distributed training with Ray / KubeRay on Minikube) scores transactions, PostgreSQL stores alerts, and Streamlit shows them live. Fully dockerized stack."
+      },
+      "stack": ["Python", "XGBoost", "Airflow", "MLflow", "Ray", "KubeRay", "PostgreSQL", "Streamlit", "Docker", "Minikube"],
+      "repo_url": "https://github.com/Thomas-L-debug/fraud-detection",
+      "demo_url": null,
+      "video_url": "https://www.youtube.com/watch?v=isQfIORi6FA",
+      "image": null,
+      "context": {
+        "fr": "Projet Jedha Lead : industrialiser un modèle de fraude, pas seulement l'entraîner. Le plus intéressant, c'est le hot-swap du champion MLflow — un job Ray peut republier le modèle pendant que le DAG continue de scorer.",
+        "en": "Jedha Lead project: industrializing a fraud model, not just training it. The interesting part is the MLflow champion hot-swap — a Ray job can republish the model while the DAG keeps scoring."
+      }
+    },
+    {
       "id": "fake-news-pipeline",
       "featured": true,
       "title": {
@@ -267,6 +288,7 @@
     "viewGithub": { "fr": "Voir GitHub", "en": "View GitHub" },
     "repo": { "fr": "Code source", "en": "Source code" },
     "demo": { "fr": "Démo", "en": "Demo" },
+    "video": { "fr": "Vidéo YouTube", "en": "YouTube video" },
     "context": { "fr": "Mon regard", "en": "My take" },
     "email": { "fr": "Email", "en": "Email" },
     "linkedinProfile": { "fr": "Profil LinkedIn", "en": "LinkedIn profile" },

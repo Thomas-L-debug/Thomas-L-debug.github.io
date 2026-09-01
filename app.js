@@ -171,6 +171,10 @@ function renderProjects() {
         ? `<a href="${project.demo_url}" target="_blank" rel="noopener noreferrer">${t(labels.demo)}</a>`
         : "";
 
+      const videoLink = project.video_url
+        ? `<a href="${project.video_url}" target="_blank" rel="noopener noreferrer">${t(labels.video)}</a>`
+        : "";
+
       const contextBlock = project.context
         ? `<div class="project-context">
             <span class="project-context-label">${t(labels.context)}</span>
@@ -188,6 +192,7 @@ function renderProjects() {
           </div>
           <div class="project-links">
             <a href="${project.repo_url}" target="_blank" rel="noopener noreferrer">${t(labels.repo)}</a>
+            ${videoLink}
             ${demoLink}
           </div>
         </article>
