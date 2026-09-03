@@ -16,14 +16,14 @@
       "en": "Trilingual (FR/EN/DE) Fullstack developer — I design and build end-to-end web applications."
     },
     "photo": "assets/images/photo-pro.jpg",
-    "cv": "assets/pdf/cv.pdf",
+    "cv": "assets/pdf/CV_thomas_loriot_fr_fullstack.pdf",
     "email": "thomas.loriot@hotmail.com",
     "github": "https://github.com/Thomas-L-debug",
     "linkedin": "https://www.linkedin.com/in/thomas-loriot-308424390/"
   },
   "about": {
-    "fr": "Ingénieur IT avec 3 ans d'expérience, diplômé de l'UTT (2015–2022). J'ai développé pendant 3 ans, à la tête d'un établissement familial, des compétences solides en gestion de projet, management d'équipe et relation client. Fort esprit pédagogique, j'ai aussi formé des équipes techniques et opérationnelles à de nouveaux outils. Je recherche aujourd'hui un poste de développeur Fullstack à Paris.",
-    "en": "IT engineer with 3 years of experience, graduate of UTT (2015–2022). Over 3 years running a family establishment, I built strong skills in project management, team leadership, and client relations. With a strong pedagogical mindset, I've also trained technical and operational teams on new tools. I'm now looking for a Fullstack Developer position in Paris."
+    "fr": "Ingénieur IT avec 3 ans d'expérience, diplômé de l'UTT (2015–2022). A la tête d'un établissement familial, des compétences solides en gestion de projet, management d'équipe et relation client. Fort esprit pédagogique, j'ai aussi formé des équipes techniques et opérationnelles à de nouveaux outils. Je recherche aujourd'hui un poste de développeur Fullstack à Paris.",
+    "en": "IT engineer with 3 years of experience, graduate of UTT (2015–2022). Running a family establishment, I built strong skills in project management, team leadership, and client relations. With a strong pedagogical mindset, I've also trained technical and operational teams on new tools. I'm now looking for a Fullstack Developer position in Paris."
   },
   "experience": [
     {
@@ -131,27 +131,6 @@
     }
   ],
   "projects": [
-    {
-      "id": "fraud-detection",
-      "featured": true,
-      "title": {
-        "fr": "Détection de fraude en temps réel",
-        "en": "Real-time fraud detection"
-      },
-      "summary": {
-        "fr": "Pipeline MLOps de scoring de paiements : Airflow orchestre un DAG à la minute, un modèle XGBoost (champion MLflow, entraînement distribué optionnel avec Ray / KubeRay sur Minikube) score les transactions, PostgreSQL stocke les alertes et Streamlit les affiche en live. Stack dockerisée de bout en bout.",
-        "en": "MLOps payment-scoring pipeline: Airflow runs a DAG every minute, an XGBoost model (MLflow champion, optional distributed training with Ray / KubeRay on Minikube) scores transactions, PostgreSQL stores alerts, and Streamlit shows them live. Fully dockerized stack."
-      },
-      "stack": ["Python", "XGBoost", "Airflow", "MLflow", "Ray", "KubeRay", "PostgreSQL", "Streamlit", "Docker", "Minikube"],
-      "repo_url": "https://github.com/Thomas-L-debug/fraud-detection",
-      "demo_url": null,
-      "video_url": "https://www.youtube.com/watch?v=isQfIORi6FA",
-      "image": null,
-      "context": {
-        "fr": "Projet Jedha Lead : industrialiser un modèle de fraude, pas seulement l'entraîner. Le plus intéressant, c'est le hot-swap du champion MLflow — un job Ray peut republier le modèle pendant que le DAG continue de scorer.",
-        "en": "Jedha Lead project: industrializing a fraud model, not just training it. The interesting part is the MLflow champion hot-swap — a Ray job can republish the model while the DAG keeps scoring."
-      }
-    },
     {
       "id": "fake-news-pipeline",
       "featured": true,
@@ -288,7 +267,6 @@
     "viewGithub": { "fr": "Voir GitHub", "en": "View GitHub" },
     "repo": { "fr": "Code source", "en": "Source code" },
     "demo": { "fr": "Démo", "en": "Demo" },
-    "video": { "fr": "Vidéo YouTube", "en": "YouTube video" },
     "context": { "fr": "Mon regard", "en": "My take" },
     "email": { "fr": "Email", "en": "Email" },
     "linkedinProfile": { "fr": "Profil LinkedIn", "en": "LinkedIn profile" },
