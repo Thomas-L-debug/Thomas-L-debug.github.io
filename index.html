@@ -3,34 +3,68 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Thomas Loriot — Portfolio</title>
+  <title>Thomas Loriot — Ingénieur fullstack</title>
+  <meta name="description" content="Ingénieur fullstack à Paris (FR/EN/DE). Apps mobiles, backends et pipelines ML en production. Blindfold Chess Trainer arrive sur le Play Store." />
+  <meta name="theme-color" content="#fafafa" />
+  <link rel="canonical" href="https://thomas-l-debug.github.io/" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/images/photo-pro-square.jpg" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:url" content="https://thomas-l-debug.github.io/" />
+  <meta property="og:title" content="Thomas Loriot — Ingénieur fullstack" />
+  <meta property="og:description" content="Ingénieur fullstack à Paris (FR/EN/DE). Apps mobiles, backends et pipelines ML en production." />
+  <meta property="og:image" content="https://thomas-l-debug.github.io/assets/images/og.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Thomas Loriot — Ingénieur fullstack" />
+  <meta name="twitter:description" content="Ingénieur fullstack à Paris (FR/EN/DE). Apps mobiles, backends et pipelines ML en production." />
+  <meta name="twitter:image" content="https://thomas-l-debug.github.io/assets/images/og.jpg" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main" id="skip-link">Aller au contenu</a>
+
   <header class="header" id="header">
     <div class="container header-inner">
       <a href="#" class="logo" id="nav-name">Thomas Loriot</a>
       <nav class="nav" id="nav" aria-label="Navigation principale"></nav>
-      <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Changer de langue">FR</button>
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Changer de langue">FR</button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero section" id="hero"></section>
     <section class="section" id="about"></section>
-    <section class="section section-alt" id="education"></section>
+    <section class="section section-alt" id="projects"></section>
     <section class="section" id="experience"></section>
     <section class="section section-alt" id="skills"></section>
-    <section class="section" id="projects"></section>
-    <section class="section" id="contact"></section>
+    <section class="section" id="education"></section>
+    <section class="section section-alt" id="contact"></section>
   </main>
 
   <footer class="footer" id="footer"></footer>
 
   <div class="error-banner hidden" id="error-banner" role="alert"></div>
+
+  <noscript>
+    <div class="container" style="padding: 4rem 1.5rem">
+      <h1>Thomas Loriot</h1>
+      <p>Ingénieur fullstack à Paris (FR / EN / DE).</p>
+      <p><a href="mailto:thomas.loriot@hotmail.com">thomas.loriot@hotmail.com</a> · <a href="https://github.com/Thomas-L-debug">GitHub</a></p>
+    </div>
+  </noscript>
 
   <script src="app.js"></script>
 </body>

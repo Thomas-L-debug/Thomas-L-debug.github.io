@@ -1,29 +1,46 @@
 {
   "meta": {
     "siteTitle": {
-      "fr": "Thomas Loriot — Tech Lead IA & MLOps",
-      "en": "Thomas Loriot — AI Tech Lead & MLOps"
-    }
+      "fr": "Thomas Loriot — Ingénieur fullstack",
+      "en": "Thomas Loriot — Fullstack engineer"
+    },
+    "description": {
+      "fr": "Ingénieur fullstack à Paris (FR/EN/DE). Apps mobiles, backends et pipelines ML en production. Blindfold Chess Trainer arrive sur le Play Store.",
+      "en": "Fullstack engineer in Paris (FR/EN/DE). Mobile apps, backends, and production ML pipelines. Blindfold Chess Trainer is heading to the Play Store."
+    },
+    "siteUrl": "https://thomas-l-debug.github.io",
+    "ogImage": "assets/images/og.jpg"
   },
   "profile": {
     "name": "Thomas Loriot",
     "title": {
-      "fr": "Ingénieur développeur Fullstack",
-      "en": "Computer science engineer, Fullstack developer"
+      "fr": "Ingénieur développeur fullstack",
+      "en": "Fullstack engineer"
     },
     "tagline": {
-      "fr": "Ingénieur développeur Fullstack trilingue (FR/EN/DE) — je conçois et développe des applications web de bout en bout.",
-      "en": "Trilingual (FR/EN/DE) Fullstack developer — I design and build end-to-end web applications."
+      "fr": "Trilingue FR / EN / DE — je conçois des applications de bout en bout et j'industrialise des pipelines ML en production.",
+      "en": "Trilingual FR / EN / DE — I design end-to-end applications and industrialize ML pipelines in production."
     },
-    "photo": "assets/images/photo-pro.jpg",
-    "cv": "assets/pdf/CV_thomas_loriot_fr_fullstack.pdf",
+    "location": {
+      "fr": "Paris",
+      "en": "Paris"
+    },
+    "availability": {
+      "fr": "En recherche d'un poste fullstack",
+      "en": "Open to fullstack roles"
+    },
+    "photo": "assets/images/photo-pro-square.jpg",
+    "cv": {
+      "fr": "assets/pdf/CV_Thomas_Loriot_2026_fr.pdf",
+      "en": "assets/pdf/CV_Thomas_Loriot_2026_en.pdf"
+    },
     "email": "thomas.loriot@hotmail.com",
     "github": "https://github.com/Thomas-L-debug",
     "linkedin": "https://www.linkedin.com/in/thomas-loriot-308424390/"
   },
   "about": {
-    "fr": "Ingénieur IT avec 3 ans d'expérience, diplômé de l'UTT (2015–2022). A la tête d'un établissement familial, des compétences solides en gestion de projet, management d'équipe et relation client. Fort esprit pédagogique, j'ai aussi formé des équipes techniques et opérationnelles à de nouveaux outils. Je recherche aujourd'hui un poste de développeur Fullstack à Paris.",
-    "en": "IT engineer with 3 years of experience, graduate of UTT (2015–2022). Running a family establishment, I built strong skills in project management, team leadership, and client relations. With a strong pedagogical mindset, I've also trained technical and operational teams on new tools. I'm now looking for a Fullstack Developer position in Paris."
+    "fr": "Ingénieur diplômé de l'UTT, je construis des applications de bout en bout et j'industrialise des pipelines ML. En mission freelance chez Eclaire (IA en production, Flutter), je prépare aussi le lancement de Blindfold Chess Trainer sur le Play Store. Je cherche un poste de développeur fullstack à Paris. Trois ans à la tête d'un établissement familial m'ont formé à la gestion de projet, au management et à la relation client.",
+    "en": "UTT-trained engineer: I ship end-to-end applications and industrialize ML pipelines. I'm currently on a freelance AI mission at Eclaire (Flutter in production) and preparing Blindfold Chess Trainer for Play Store testing. I'm looking for a fullstack developer role in Paris. Three years running a family guest house built my project-management, team-leadership, and client-facing skills."
   },
   "experience": [
     {
@@ -31,12 +48,12 @@
       "role": { "fr": "Consultant Tech Lead IA", "en": "AI Tech Lead Consultant" },
       "company": "Eclaire (startup)",
       "location": { "fr": "Paris", "en": "Paris" },
-      "period": { "fr": "Depuis 2026 (freelance)", "en": "Since 2026 (freelance)" },
+      "period": { "fr": "2026 – aujourd'hui · freelance", "en": "2026 – present · freelance" },
       "description": {
         "fr": "Conception et industrialisation de solutions d'intelligence artificielle en production (NDA signé), pour une application fullstack multiplateforme développée avec Flutter qui simplifie l'accès à de grandes quantités de données publiques. Backend Dart (Shelf) et base PostgreSQL : les données sont collectées via API, enrichies par un modèle de langage local (Ollama sur GPU), puis rendues disponibles via une interface moderne et responsive. Ensemble containerisé avec Docker et géré via des outils de développement modernes (Makefile, GitHub Actions, Airflow).",
         "en": "Designing and industrializing AI solutions in production (NDA signed), for a cross-platform fullstack app built with Flutter that simplifies access to large volumes of public data. Dart (Shelf) backend and PostgreSQL database: data is collected via API, enriched by a local LLM (Ollama on GPU), then served through a modern, responsive interface. The whole stack is containerized with Docker and managed with modern dev tooling (Makefile, GitHub Actions, Airflow)."
       },
-      "stack": ["Flutter", "Dart", "PostgreSQL", "Ollama", "Docker", "Airflow", "GitHub Actions", "Makefile"]
+      "stack": ["Flutter", "Dart", "PostgreSQL", "Ollama", "Docker", "Airflow", "GitHub Actions"]
     },
     {
       "id": "gite",
@@ -72,21 +89,24 @@
         "fr": "Développement de nouvelles fonctionnalités sur une plateforme SaaS de signature et de suivi d'acquisitions immobilières. Participation au cycle complet de développement (front & back) au sein d'une équipe agile.",
         "en": "Developed new features on a SaaS platform for e-signatures and real estate acquisition tracking. Contributed to the full development cycle (front & back) within an agile team."
       },
-      "stack": ["JavaScript", "Fullstack", "SaaS"]
+      "stack": ["JavaScript"]
     }
   ],
   "education": [
     {
       "id": "jedha",
-      "degree": { "fr": "Data Scientist Lead", "en": "Data Scientist Lead" },
+      "degree": {
+        "fr": "Certification Lead Data Science & Engineering",
+        "en": "Lead Data Science & Engineering certificate"
+      },
       "school": "Jedha",
       "location": { "fr": "Paris", "en": "Paris" },
       "period": { "fr": "2026", "en": "2026" },
       "description": {
-        "fr": "Programme Lead Data Science & Engineering : machine learning avancé, pipelines MLOps, déploiement cloud et bonnes pratiques de production. Certification RNCP 38777 (en cours).",
-        "en": "Lead Data Science & Engineering program: advanced machine learning, MLOps pipelines, cloud deployment, and production best practices. RNCP 38777 certification (in progress)."
+        "fr": "Programme Lead Data Science & Engineering : machine learning avancé, pipelines MLOps, déploiement cloud et bonnes pratiques de production.",
+        "en": "Lead Data Science & Engineering program: advanced machine learning, MLOps pipelines, cloud deployment, and production best practices."
       },
-      "stack": ["Python", "MLOps", "Machine Learning", "Docker", "Kubernetes", "CI/CD", "AWS"]
+      "stack": ["Python", "MLOps", "Docker", "Kubernetes", "CI/CD", "AWS"]
     },
     {
       "id": "utt",
@@ -106,49 +126,43 @@
   ],
   "skills": [
     {
+      "category": { "fr": "Langages & app", "en": "Languages & apps" },
+      "items": ["Python", "JavaScript", "SQL", "Dart", "Flutter", "Kotlin", "Jetpack Compose"]
+    },
+    {
       "category": { "fr": "Data & ML", "en": "Data & ML" },
-      "items": ["Python", "SQL", "pandas", "PyTorch", "Machine Learning", "MLOps", "MLflow"]
+      "items": ["pandas", "XGBoost", "MLflow", "MLOps", "Airflow", "PostgreSQL"]
     },
     {
-      "category": { "fr": "Infrastructure & Cloud", "en": "Infrastructure & Cloud" },
-      "items": ["Docker", "Kubernetes", "AWS", "S3", "EC2", "EKS", "Helm", "Airflow"]
+      "category": { "fr": "Infra & CI/CD", "en": "Infra & CI/CD" },
+      "items": ["Docker", "AWS", "GitHub Actions", "Git", "Linux", "Kubernetes"]
     },
     {
-      "category": { "fr": "Frontend", "en": "Frontend" },
-      "items": ["React", "Vue.js", "HTML/CSS"]
-    },
-    {
-      "category": { "fr": "Développement & CI/CD", "en": "Development & CI/CD" },
-      "items": ["JavaScript", "Java", "PHP", "CI/CD", "GitHub Actions", "Flutter", "Git"]
-    },
-    {
-      "category": { "fr": "Outils & Méthodes", "en": "Tools & Methods" },
-      "items": ["Linux", "Agile/Scrum"]
-    },
-    {
-      "category": { "fr": "Langues", "en": "Languages" },
+      "category": { "fr": "Langues", "en": "Spoken languages" },
       "items": ["Français (natif)", "Allemand (natif)", "Anglais (bilingue)"]
     }
   ],
   "projects": [
     {
-      "id": "fake-news-pipeline",
+      "id": "fraud-detection",
       "featured": true,
       "title": {
-        "fr": "Fake News Pipeline — Climat",
-        "en": "Fake News Pipeline — Climate"
+        "fr": "Détection de fraude en temps réel",
+        "en": "Real-time fraud detection"
       },
       "summary": {
-        "fr": "Pipeline MLOps de détection de fake news sur le climat : ingestion via Airflow, classification ML, dashboard Streamlit et monitoring de drift avec Evidently.",
-        "en": "MLOps pipeline for climate fake news detection: Airflow ingestion, ML classification, Streamlit dashboard, and Evidently drift monitoring."
+        "fr": "Pipeline MLOps de scoring de paiements : Airflow orchestre un DAG à la minute, un modèle XGBoost (champion MLflow, entraînement distribué optionnel avec Ray / KubeRay) score les transactions, PostgreSQL stocke les alertes et Streamlit les affiche en live.",
+        "en": "MLOps payment-scoring pipeline: Airflow runs a DAG every minute, an XGBoost model (MLflow champion, optional distributed training with Ray / KubeRay) scores transactions, PostgreSQL stores alerts, and Streamlit shows them live."
       },
-      "stack": ["Python", "Airflow", "PostgreSQL", "Streamlit", "Evidently", "Docker", "GitHub Actions"],
-      "repo_url": "https://github.com/Olivier-52/fake-news-pipeline",
+      "stack": ["Python", "XGBoost", "Airflow", "MLflow", "Ray", "PostgreSQL", "Streamlit", "Docker"],
+      "repo_url": "https://github.com/Thomas-L-debug/fraud-detection",
       "demo_url": null,
-      "image": null,
+      "video_url": "https://www.youtube.com/watch?v=isQfIORi6FA",
+      "image": "assets/projects/fraud-detection.jpg",
+      "badge": null,
       "context": {
-        "fr": "Projet commun réalisé pendant ma formation Jedha. Le projet qui m'a le plus fait progresser en MLOps : orchestration Airflow, pipeline de bout en bout, dashboard et monitoring du drift.",
-        "en": "A group project completed during my Jedha training. Technically, this project helped me grow the most in MLOps: Airflow orchestration, end-to-end pipeline, dashboard, and drift monitoring."
+        "fr": "Projet Jedha Lead : industrialiser un modèle de fraude, pas seulement l'entraîner. Le plus intéressant, c'est le hot-swap du champion MLflow — un job Ray peut republier le modèle pendant que le DAG continue de scorer.",
+        "en": "Jedha Lead project: industrializing a fraud model, not just training it. The interesting part is the MLflow champion hot-swap — a Ray job can republish the model while the DAG keeps scoring."
       }
     },
     {
@@ -159,22 +173,46 @@
         "en": "Blindfold Chess Trainer"
       },
       "summary": {
-        "fr": "Application Android (Kotlin + Jetpack Compose) pour s'entraîner aux échecs à l'aveugle — drills de visualisation mentale, interface calme sans gamification addictive.",
-        "en": "Android app (Kotlin + Jetpack Compose) to train blindfold chess — mental visualization drills, calm UI without addictive gamification."
+        "fr": "Application Android (Kotlin + Jetpack Compose) pour s'entraîner aux échecs à l'aveugle — drills de visualisation mentale, interface calme, sans streaks ni pression. Phase de tests Play Store bientôt lancée.",
+        "en": "Android app (Kotlin + Jetpack Compose) to train blindfold chess — mental visualization drills, calm UI, no streaks or pressure. Play Store closed testing launching soon."
       },
-      "stack": ["Kotlin", "Jetpack Compose", "Android", "chesslib", "GitHub Actions"],
+      "stack": ["Kotlin", "Jetpack Compose", "Android", "Stockfish", "GitHub Actions"],
       "repo_url": "https://github.com/Thomas-L-debug/blindfold-chess-trainer",
+      "demo_url": null,
+      "video_url": null,
+      "image": "assets/projects/blindfold-chess.jpg",
+      "badge": {
+        "fr": "Play Store — tests bientôt",
+        "en": "Play Store — testing soon"
+      },
+      "context": {
+        "fr": "Projet personnel né de ma pratique des échecs depuis tout petit : une app qui respecte l'utilisateur. C'est aussi mon terrain d'apprentissage Android natif — Kotlin, Compose, Stockfish embarqué, 136 tests. La phase de test fermé Play Store démarre bientôt.",
+        "en": "A personal project born from chess since childhood: an app that respects the user. It's also my playground for native Android — Kotlin, Compose, embedded Stockfish, 136 tests. Play Store closed testing starts soon."
+      }
+    },
+    {
+      "id": "fake-news-pipeline",
+      "featured": false,
+      "title": {
+        "fr": "Fake News Pipeline — Climat",
+        "en": "Fake News Pipeline — Climate"
+      },
+      "summary": {
+        "fr": "Pipeline MLOps de détection de fake news sur le climat : ingestion via Airflow, classification ML, dashboard Streamlit et monitoring de drift avec Evidently.",
+        "en": "MLOps pipeline for climate fake news detection: Airflow ingestion, ML classification, Streamlit dashboard, and Evidently drift monitoring."
+      },
+      "stack": ["Python", "Airflow", "PostgreSQL", "Streamlit", "Evidently", "Docker", "GitHub Actions"],
+      "repo_url": null,
       "demo_url": null,
       "image": null,
       "context": {
-        "fr": "Projet personnel né de ma pratique des échecs depuis tout petit : je voulais une app qui respecte l'utilisateur, sans streaks ni pression. C'est aussi mon terrain d'apprentissage Android natif — Kotlin, Compose, architecture modulaire — loin du rush des features.",
-        "en": "A personal project born from my chess practice since my young age : I wanted an app that respects the user, with no streaks or pressure. It's also my playground for native Android — Kotlin, Compose, modular architecture — away from the feature rush."
+        "fr": "Projet commun réalisé pendant ma formation Jedha. Le projet qui m'a le plus fait progresser en MLOps : orchestration Airflow, pipeline de bout en bout, dashboard et monitoring du drift.",
+        "en": "A group project completed during my Jedha training. Technically, this project helped me grow the most in MLOps: Airflow orchestration, end-to-end pipeline, dashboard, and drift monitoring."
       }
     },
-
     {
       "id": "uber-pipeline",
-      "featured": true,
+      "featured": false,
       "title": {
         "fr": "Pipeline Uber / NYC Taxi",
         "en": "Uber / NYC Taxi Pipeline"
@@ -183,18 +221,18 @@
         "fr": "Pipeline Data Engineer d'ingestion et de traitement de données Uber et NYC Taxi — collecte, transformation et orchestration de flux à grande échelle.",
         "en": "Data engineering pipeline for ingesting and processing Uber and NYC Taxi data — collection, transformation, and large-scale flow orchestration."
       },
-      "stack": ["Python", "SQL", "ETL", "Data Engineering"],
+      "stack": ["Python", "SQL", "S3", "Streamlit"],
       "repo_url": "https://github.com/Thomas-L-debug/uber-pipeline-paris-7jours",
       "demo_url": null,
       "image": null,
       "context": {
-        "fr": "Ce projet a convaincu l’équipe de Jedha de m’accepter. J’ai développé mon premier pipeline data end-to-end. J’y ai appris à raisonner en flux complet (ingestion, qualité des données, transformations SQL/Python) et à anticiper les problématiques de volumétrie.",
-        "en": "It was this work that convinced the Jedha team to accept me. I built my first true end-to-end data pipeline. This project taught me to reason in full data flows — from ingestion and data quality to SQL/Python transformations — while anticipating the challenges that come with growing data volumes."
+        "fr": "Ce projet a convaincu l'équipe de Jedha de m'accepter. J'ai développé mon premier pipeline data end-to-end. J'y ai appris à raisonner en flux complet (ingestion, qualité des données, transformations SQL/Python) et à anticiper les problématiques de volumétrie.",
+        "en": "This work convinced the Jedha team to accept me. I built my first true end-to-end data pipeline. This project taught me to reason in full data flows — from ingestion and data quality to SQL/Python transformations — while anticipating the challenges that come with growing data volumes."
       }
     },
     {
       "id": "local-airflow",
-      "featured": true,
+      "featured": false,
       "title": {
         "fr": "Local Airflow Server",
         "en": "Local Airflow Server"
@@ -208,11 +246,10 @@
       "demo_url": null,
       "image": null,
       "context": {
-        "fr": "Le chaînon manquant entre mon laptop et le cloud : orchestrer localement tout en déléguant le calcul lourd à une VM distante. Un setup pragmatique pour prototyper du MLOps sans tout déployer d'emblée sur AWS.",
-        "en": "The missing link between my laptop and the cloud: orchestrate locally while offloading heavy compute to a remote VM. A pragmatic setup for prototyping MLOps without deploying everything to AWS upfront."
+        "fr": "Exercice Jedha (fork du starter bootcamp) : orchestrer localement tout en déléguant le calcul lourd à une VM distante.",
+        "en": "Jedha exercise (fork of the bootcamp starter): orchestrate locally while offloading heavy compute to a remote VM."
       }
     },
-
     {
       "id": "essais-en-clair",
       "featured": false,
@@ -225,12 +262,12 @@
         "en": "User testing project to gather feedback from early testers on a web application."
       },
       "stack": ["HTML", "Web"],
-      "repo_url": "https://github.com/Thomas-L-debug/essais-en-clair-test",
+      "repo_url": null,
       "demo_url": null,
       "image": null,
       "context": {
-        "fr": "Mettre un prototype devant de vrais utilisateurs m'a rappelé que la technique ne vaut rien sans retour terrain. Ce projet, c'est l'écoute avant l'itération.",
-        "en": "Putting a prototype in front of real users reminded me that tech is worthless without field feedback. This project is about listening before iterating."
+        "fr": "Mettre un prototype devant de vrais utilisateurs m'a rappelé que la technique ne vaut rien sans retour terrain.",
+        "en": "Putting a prototype in front of real users reminded me that tech is worthless without field feedback."
       }
     },
     {
@@ -245,12 +282,12 @@
         "en": "Simplified Doordash API replica for Jedha exercises."
       },
       "stack": ["Python", "API"],
-      "repo_url": "https://github.com/Thomas-L-debug/doordash-copycat",
+      "repo_url": null,
       "demo_url": null,
       "image": null,
       "context": {
-        "fr": "Exercice pédagogique pour comprendre l'architecture d'une API de livraison à grande échelle. Utile pour déconstruire un système complexe en briques simples.",
-        "en": "A learning exercise to understand the architecture of a large-scale delivery API. Useful for breaking a complex system into simple building blocks."
+        "fr": "Exercice pédagogique pour comprendre l'architecture d'une API de livraison à grande échelle.",
+        "en": "A learning exercise to understand the architecture of a large-scale delivery API."
       }
     }
   ],
@@ -264,12 +301,26 @@
   },
   "labels": {
     "downloadCv": { "fr": "Télécharger le CV", "en": "Download CV" },
-    "viewGithub": { "fr": "Voir GitHub", "en": "View GitHub" },
+    "contactCta": { "fr": "Me contacter", "en": "Get in touch" },
+    "viewGithub": { "fr": "GitHub", "en": "GitHub" },
     "repo": { "fr": "Code source", "en": "Source code" },
     "demo": { "fr": "Démo", "en": "Demo" },
+    "video": { "fr": "Vidéo", "en": "Video" },
     "context": { "fr": "Mon regard", "en": "My take" },
     "email": { "fr": "Email", "en": "Email" },
+    "location": { "fr": "Lieu", "en": "Location" },
     "linkedinProfile": { "fr": "Profil LinkedIn", "en": "LinkedIn profile" },
-    "rights": { "fr": "Tous droits réservés.", "en": "All rights reserved." }
+    "contactLead": {
+      "fr": "Disponible à Paris. Je réponds généralement sous 24 h.",
+      "en": "Based in Paris. I usually reply within 24 hours."
+    },
+    "moreGithub": { "fr": "Autres repos sur GitHub", "en": "More on GitHub" },
+    "menu": { "fr": "Menu", "en": "Menu" },
+    "skip": { "fr": "Aller au contenu", "en": "Skip to content" },
+    "langAria": {
+      "fr": "Langue actuelle : français. Passer en anglais.",
+      "en": "Current language: English. Switch to French."
+    },
+    "rights": { "fr": "", "en": "" }
   }
 }
