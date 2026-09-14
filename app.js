@@ -131,6 +131,10 @@ function renderTimeline(items, { titleKey, orgKey }) {
           </div>`
         : "";
 
+      const link = item.url
+        ? `<p class="timeline-link"><a href="${item.url}" target="_blank" rel="noopener noreferrer">${item.urlLabel ? t(item.urlLabel) : item.url}</a></p>`
+        : "";
+
       return `
         <article class="timeline-item">
           <div class="timeline-meta">
@@ -141,6 +145,7 @@ function renderTimeline(items, { titleKey, orgKey }) {
             <h3 class="timeline-title">${t(item[titleKey])}</h3>
             <p class="timeline-org">${item[orgKey]}</p>
             <p class="timeline-desc">${t(item.description)}</p>
+            ${link}
             ${stack}
           </div>
         </article>
@@ -280,9 +285,17 @@ function renderContact() {
   const items = [
     { label: t(labels.location), value: t(profile.location), href: null },
     { label: t(labels.email), value: profile.email, href: `mailto:${profile.email}` },
+  ];
+
+  if (profile.phone) {
+    const tel = String(profile.phone).replace(/[^\d+]/g, "");
+    items.push({ label: t(labels.phone), value: profile.phone, href: `tel:${tel}` });
+  }
+
+  items.push(
     { label: "GitHub", value: githubHandle(), href: profile.github },
     { label: "LinkedIn", value: t(labels.linkedinProfile), href: profile.linkedin },
-  ];
+  );
 
   document.getElementById("contact").innerHTML = `
     <div class="container">
@@ -335,6 +348,7 @@ function renderJsonLd() {
     jobTitle: t(data.profile.title),
     url: origin,
     email: data.profile.email,
+    telephone: data.profile.phone || undefined,
     image: `${origin}/${data.profile.photo}`,
     sameAs: [data.profile.github, data.profile.linkedin],
     address: {

@@ -1,12 +1,12 @@
 {
   "meta": {
     "siteTitle": {
-      "fr": "Thomas Loriot — Ingénieur fullstack",
-      "en": "Thomas Loriot — Fullstack engineer"
+      "fr": "Thomas Loriot — Ingénieur logiciel full-stack · Data / MLOps",
+      "en": "Thomas Loriot — Full-stack software engineer · Data / MLOps"
     },
     "description": {
-      "fr": "Ingénieur fullstack à Paris (FR/EN/DE). Apps mobiles, backends et pipelines ML en production. Blindfold Chess Trainer arrive sur le Play Store.",
-      "en": "Fullstack engineer in Paris (FR/EN/DE). Mobile apps, backends, and production ML pipelines. Blindfold Chess Trainer is heading to the Play Store."
+      "fr": "Ingénieur logiciel full-stack · Data / MLOps à Paris (FR/EN/DE). Applications, API et pipelines ML en production. Disponibilité immédiate.",
+      "en": "Full-stack software engineer · Data / MLOps in Paris (FR/EN/DE). Apps, APIs, and production ML pipelines. Available immediately."
     },
     "siteUrl": "https://thomas-l-debug.github.io",
     "ogImage": "assets/images/og.jpg"
@@ -14,97 +14,103 @@
   "profile": {
     "name": "Thomas Loriot",
     "title": {
-      "fr": "Ingénieur développeur fullstack",
-      "en": "Fullstack engineer"
+      "fr": "Ingénieur logiciel full-stack · Data / MLOps",
+      "en": "Full-stack software engineer · Data / MLOps"
     },
     "tagline": {
-      "fr": "Trilingue FR / EN / DE — je conçois des applications de bout en bout et j'industrialise des pipelines ML en production.",
-      "en": "Trilingual FR / EN / DE — I design end-to-end applications and industrialize ML pipelines in production."
+      "fr": "Je développe des applications full-stack à forte composante data/MLOps : interfaces, API, PostgreSQL, Airflow, MLflow, Docker et CI/CD.",
+      "en": "I build full-stack applications with a strong data/MLOps focus: interfaces, APIs, PostgreSQL, Airflow, MLflow, Docker, and CI/CD."
     },
     "location": {
-      "fr": "Paris",
-      "en": "Paris"
+      "fr": "Paris / Île-de-France",
+      "en": "Paris / Île-de-France"
     },
     "availability": {
-      "fr": "En recherche d'un poste fullstack",
-      "en": "Open to fullstack roles"
+      "fr": "Disponibilité immédiate",
+      "en": "Available immediately"
     },
     "photo": "assets/images/photo-pro-square.jpg",
     "cv": {
       "fr": "assets/pdf/CV_Thomas_Loriot_2026_fr.pdf",
       "en": "assets/pdf/CV_Thomas_Loriot_2026_en.pdf"
     },
-    "email": "thomas.loriot@hotmail.com",
+    "email": "thomasaparis.loriot@gmail.com",
+    "phone": "+33 6 51 44 41 96",
     "github": "https://github.com/Thomas-L-debug",
     "linkedin": "https://www.linkedin.com/in/thomas-loriot-308424390/"
   },
   "about": {
-    "fr": "Ingénieur diplômé de l'UTT, je construis des applications de bout en bout et j'industrialise des pipelines ML. En mission freelance chez Eclaire (IA en production, Flutter), je prépare aussi le lancement de Blindfold Chess Trainer sur le Play Store. Je cherche un poste de développeur fullstack à Paris. Trois ans à la tête d'un établissement familial m'ont formé à la gestion de projet, au management et à la relation client.",
-    "en": "UTT-trained engineer: I ship end-to-end applications and industrialize ML pipelines. I'm currently on a freelance AI mission at Eclaire (Flutter in production) and preparing Blindfold Chess Trainer for Play Store testing. I'm looking for a fullstack developer role in Paris. Three years running a family guest house built my project-management, team-leadership, and client-facing skills."
+    "fr": "Ingénieur logiciel diplômé de l'UTT, formé en Data Science & Engineering à Jedha. Je développe des applications full-stack à forte composante data/MLOps. En freelance chez Éclaire (plateforme d'essais cliniques), je prépare aussi le lancement de Blindfold Chess Trainer sur le Play Store. Je recherche un poste d'ingénieur logiciel full-stack orienté data à Paris / Île-de-France ou en remote.",
+    "en": "UTT-trained software engineer with a Jedha Data Science & Engineering background. I build full-stack applications with a strong data/MLOps focus. Currently freelance at Éclaire (clinical-trials platform) and preparing Blindfold Chess Trainer for the Play Store. Looking for a data-oriented full-stack software engineering role in Paris / Île-de-France or remote."
   },
   "experience": [
     {
       "id": "eclaire",
-      "role": { "fr": "Consultant Tech Lead IA", "en": "AI Tech Lead Consultant" },
-      "company": "Eclaire (startup)",
+      "role": { "fr": "Ingénieur full-stack / Data", "en": "Full-stack / Data Engineer" },
+      "company": "Éclaire — plateforme d'essais cliniques",
       "location": { "fr": "Paris", "en": "Paris" },
-      "period": { "fr": "2026 – aujourd'hui · freelance", "en": "2026 – present · freelance" },
+      "period": { "fr": "Janvier 2026 – aujourd'hui · freelance", "en": "January 2026 – present · freelance" },
       "description": {
-        "fr": "Conception et industrialisation de solutions d'intelligence artificielle en production (NDA signé), pour une application fullstack multiplateforme développée avec Flutter qui simplifie l'accès à de grandes quantités de données publiques. Backend Dart (Shelf) et base PostgreSQL : les données sont collectées via API, enrichies par un modèle de langage local (Ollama sur GPU), puis rendues disponibles via une interface moderne et responsive. Ensemble containerisé avec Docker et géré via des outils de développement modernes (Makefile, GitHub Actions, Airflow).",
-        "en": "Designing and industrializing AI solutions in production (NDA signed), for a cross-platform fullstack app built with Flutter that simplifies access to large volumes of public data. Dart (Shelf) backend and PostgreSQL database: data is collected via API, enriched by a local LLM (Ollama on GPU), then served through a modern, responsive interface. The whole stack is containerized with Docker and managed with modern dev tooling (Makefile, GitHub Actions, Airflow)."
+        "fr": "Conception end-to-end d'une plateforme santé : collecte API → PostgreSQL → enrichissement par LLM local (Ollama) → backend Dart (Shelf) → interface Flutter multiplateforme. Pipeline et déploiement automatisés.",
+        "en": "End-to-end design of a health platform: API collection → PostgreSQL → local LLM enrichment (Ollama) → Dart (Shelf) backend → cross-platform Flutter interface. Automated pipeline and deployment."
       },
-      "stack": ["Flutter", "Dart", "PostgreSQL", "Ollama", "Docker", "Airflow", "GitHub Actions"]
+      "url": "https://essais-en-clair.netlify.app/",
+      "urlLabel": {
+        "fr": "Site de test — essais-en-clair.netlify.app",
+        "en": "Test site — essais-en-clair.netlify.app"
+      },
+      "stack": ["Flutter", "Dart", "PostgreSQL", "Airflow", "Ollama", "Docker", "GitHub Actions"]
     },
     {
       "id": "gite",
-      "role": { "fr": "Gestionnaire d'établissement", "en": "Establishment Manager" },
-      "company": "Gîte familial — Auxerre",
+      "role": { "fr": "Gestion opérationnelle", "en": "Operations Manager" },
+      "company": "Établissement familial — Auxerre",
       "location": { "fr": "Auxerre", "en": "Auxerre" },
       "period": { "fr": "2022 – 2025", "en": "2022 – 2025" },
       "description": {
-        "fr": "Management opérationnel complet d'un établissement accueillant jusqu'à 14 personnes : réservations, accueil clients, maintenance et comptabilité. Recrutement, formation et supervision de 2 freelances. Gestion du projet de rénovation de la piscine : cahier des charges, sélection et pilotage du prestataire, réception des travaux.",
-        "en": "Full operational management of a guest house hosting up to 14 people: reservations, guest reception, maintenance, and accounting. Recruited, trained, and supervised 2 freelancers. Managed the pool renovation project: specifications, contractor selection and oversight, and work acceptance."
+        "fr": "Parenthèse hors tech liée à un soutien familial : gestion opérationnelle d'un établissement accueillant jusqu'à 14 personnes (réservations, accueil, maintenance, comptabilité). Recrutement et supervision de 2 freelances. Reprise de l'activité d'ingénierie fin 2025.",
+        "en": "A non-tech parenthesis for family support: operational management of a guest house hosting up to 14 people (reservations, reception, maintenance, accounting). Recruited and supervised 2 freelancers. Returned to engineering at the end of 2025."
       },
       "stack": []
     },
     {
       "id": "exide",
-      "role": { "fr": "Ingénieur informatique", "en": "IT Engineer" },
+      "role": { "fr": "Stage ingénieur full-stack", "en": "Full-stack Engineering Intern" },
       "company": "Exide Group",
       "location": { "fr": "Büdingen, Allemagne", "en": "Büdingen, Germany" },
       "period": { "fr": "2021 – 2022", "en": "2021 – 2022" },
       "description": {
-        "fr": "Pilotage de la numérisation du contrôle qualité sur une ligne de production de batteries au plomb. Collaboration avec les responsables de production pour intégrer leurs processus de contrôle qualité dans un logiciel interne, et formation des opérateurs à l'utilisation du nouvel outil digital.",
-        "en": "Led the digitization of quality control on a lead-acid battery production line. Worked with production managers to integrate their quality control processes into an internal software tool, and trained operators on the new digital tool."
+        "fr": "Industrie — batteries lithium. Recueil des besoins auprès des responsables de production, paramétrage d'un outil interne de contrôle qualité, formation des opérateurs.",
+        "en": "Industry — lithium batteries. Gathered requirements from production managers, configured an internal quality-control tool, and trained operators."
       },
-      "stack": []
+      "stack": ["Java", "SQL"]
     },
     {
       "id": "legalife",
-      "role": { "fr": "Développeur fullstack", "en": "Fullstack Developer" },
+      "role": { "fr": "Stage ingénieur full-stack", "en": "Full-stack Engineering Intern" },
       "company": "LegaLife",
       "location": { "fr": "Paris", "en": "Paris" },
       "period": { "fr": "2019", "en": "2019" },
       "description": {
-        "fr": "Développement de nouvelles fonctionnalités sur une plateforme SaaS de signature et de suivi d'acquisitions immobilières. Participation au cycle complet de développement (front & back) au sein d'une équipe agile.",
-        "en": "Developed new features on a SaaS platform for e-signatures and real estate acquisition tracking. Contributed to the full development cycle (front & back) within an agile team."
+        "fr": "Secteur édition / droit. Conception et développement autonome d'une carte de logements disponibles dans un SaaS immobilier, front et back.",
+        "en": "Publishing / legal sector. Independently designed and built a map of available housing in a real-estate SaaS, front and back."
       },
-      "stack": ["JavaScript"]
+      "stack": ["JavaScript", "TypeScript", "SQL", "HTML/CSS"]
     }
   ],
   "education": [
     {
       "id": "jedha",
       "degree": {
-        "fr": "Certification Lead Data Science & Engineering",
-        "en": "Lead Data Science & Engineering certificate"
+        "fr": "Lead Data Science & Engineering",
+        "en": "Lead Data Science & Engineering"
       },
       "school": "Jedha",
       "location": { "fr": "Paris", "en": "Paris" },
-      "period": { "fr": "2026", "en": "2026" },
+      "period": { "fr": "Janvier 2026", "en": "January 2026" },
       "description": {
-        "fr": "Programme Lead Data Science & Engineering : machine learning avancé, pipelines MLOps, déploiement cloud et bonnes pratiques de production.",
-        "en": "Lead Data Science & Engineering program: advanced machine learning, MLOps pipelines, cloud deployment, and production best practices."
+        "fr": "Machine learning, data engineering, MLOps, Docker, Kubernetes, CI/CD et AWS.",
+        "en": "Machine learning, data engineering, MLOps, Docker, Kubernetes, CI/CD, and AWS."
       },
       "stack": ["Python", "MLOps", "Docker", "Kubernetes", "CI/CD", "AWS"]
     },
@@ -116,30 +122,45 @@
       },
       "school": "Université de Technologie de Troyes (UTT)",
       "location": { "fr": "Troyes", "en": "Troyes" },
-      "period": { "fr": "2015 – 2022", "en": "2015 – 2022" },
+      "period": { "fr": "2015 – 2022 · diplôme en oct. 2022", "en": "2015 – 2022 · degree in Oct. 2022" },
       "description": {
-        "fr": "Formation d'ingénieur généraliste en informatique : développement logiciel, architecture des systèmes d'information et gestion de projets techniques.",
-        "en": "Generalist computer science engineering degree: software development, information systems architecture, and technical project management."
+        "fr": "Cycle préparatoire à Troyes, avec un semestre d'échange à Shanghai en 2017. Spécialisation informatique et systèmes d'information (2017–2019). Année de césure COVID, puis stage de fin d'études chez Exide Group. Diplôme obtenu en octobre 2022.",
+        "en": "Preparatory cycle in Troyes, including an exchange semester in Shanghai in 2017. Computer science and information systems specialization (2017–2019). COVID gap year, then a final-year internship at Exide Group. Degree awarded in October 2022."
+      },
+      "stack": []
+    },
+    {
+      "id": "utt-env",
+      "degree": {
+        "fr": "Double diplôme — Ingénierie & management de l'environnement et du développement durable",
+        "en": "Double degree — Environmental engineering & sustainable development management"
+      },
+      "school": "Université de Technologie de Troyes (UTT)",
+      "location": { "fr": "Troyes", "en": "Troyes" },
+      "period": { "fr": "Sept. 2019 – juin 2020", "en": "Sept. 2019 – June 2020" },
+      "description": {
+        "fr": "Master suivi en parallèle du cursus ingénieur.",
+        "en": "Master's program taken in parallel with the engineering degree."
       },
       "stack": []
     }
   ],
   "skills": [
     {
-      "category": { "fr": "Langages & app", "en": "Languages & apps" },
-      "items": ["Python", "JavaScript", "SQL", "Dart", "Flutter", "Kotlin", "Jetpack Compose"]
+      "category": { "fr": "Full-stack", "en": "Full-stack" },
+      "items": ["Python", "JavaScript / TypeScript", "SQL", "Flutter", "Dart", "Kotlin", "Java"]
     },
     {
-      "category": { "fr": "Data & ML", "en": "Data & ML" },
-      "items": ["pandas", "XGBoost", "MLflow", "MLOps", "Airflow", "PostgreSQL"]
+      "category": { "fr": "Data / MLOps", "en": "Data / MLOps" },
+      "items": ["Airflow", "PostgreSQL", "pandas", "XGBoost", "MLflow", "Ray", "Streamlit", "Ollama"]
     },
     {
-      "category": { "fr": "Infra & CI/CD", "en": "Infra & CI/CD" },
-      "items": ["Docker", "AWS", "GitHub Actions", "Git", "Linux", "Kubernetes"]
+      "category": { "fr": "Cloud / DevOps", "en": "Cloud / DevOps" },
+      "items": ["Docker", "Kubernetes", "AWS (EC2, S3)", "GitHub Actions", "CI/CD", "Git", "Linux"]
     },
     {
       "category": { "fr": "Langues", "en": "Spoken languages" },
-      "items": ["Français (natif)", "Allemand (natif)", "Anglais (bilingue)"]
+      "items": ["Français (langue maternelle)", "Allemand (langue maternelle)", "Anglais (bilingue)"]
     }
   ],
   "projects": [
@@ -147,22 +168,22 @@
       "id": "fraud-detection",
       "featured": true,
       "title": {
-        "fr": "Détection de fraude en temps réel",
-        "en": "Real-time fraud detection"
+        "fr": "Pipeline de scoring fraude",
+        "en": "Fraud scoring pipeline"
       },
       "summary": {
-        "fr": "Pipeline MLOps de scoring de paiements : Airflow orchestre un DAG à la minute, un modèle XGBoost (champion MLflow, entraînement distribué optionnel avec Ray / KubeRay) score les transactions, PostgreSQL stocke les alertes et Streamlit les affiche en live.",
-        "en": "MLOps payment-scoring pipeline: Airflow runs a DAG every minute, an XGBoost model (MLflow champion, optional distributed training with Ray / KubeRay) scores transactions, PostgreSQL stores alerts, and Streamlit shows them live."
+        "fr": "Pipeline MLOps live : API transactions → DAG Airflow (1 min) → modèle champion MLflow → PostgreSQL → dashboard Streamlit. ~555k paiements, ~0,39 % de fraudes ; registry MLflow, fallback local, démo Docker Compose.",
+        "en": "Live MLOps pipeline: transactions API → Airflow DAG (1 min) → MLflow champion model → PostgreSQL → Streamlit dashboard. ~555k payments, ~0.39% fraud; MLflow registry, local fallback, Docker Compose demo."
       },
-      "stack": ["Python", "XGBoost", "Airflow", "MLflow", "Ray", "PostgreSQL", "Streamlit", "Docker"],
+      "stack": ["Python", "XGBoost", "Airflow", "MLflow", "Ray", "PostgreSQL", "Docker", "Kubernetes", "Streamlit"],
       "repo_url": "https://github.com/Thomas-L-debug/fraud-detection",
       "demo_url": null,
       "video_url": "https://www.youtube.com/watch?v=isQfIORi6FA",
       "image": "assets/projects/fraud-detection.jpg",
       "badge": null,
       "context": {
-        "fr": "Projet Jedha Lead : industrialiser un modèle de fraude, pas seulement l'entraîner. Le plus intéressant, c'est le hot-swap du champion MLflow — un job Ray peut republier le modèle pendant que le DAG continue de scorer.",
-        "en": "Jedha Lead project: industrializing a fraud model, not just training it. The interesting part is the MLflow champion hot-swap — a Ray job can republish the model while the DAG keeps scoring."
+        "fr": "Projet Jedha Lead (mars 2026) : industrialiser un modèle de fraude, pas seulement l'entraîner. Le plus intéressant, c'est le hot-swap du champion MLflow — un job Ray peut republier le modèle pendant que le DAG continue de scorer.",
+        "en": "Jedha Lead project (March 2026): industrializing a fraud model, not just training it. The interesting part is the MLflow champion hot-swap — a Ray job can republish the model while the DAG keeps scoring."
       }
     },
     {
@@ -173,8 +194,8 @@
         "en": "Blindfold Chess Trainer"
       },
       "summary": {
-        "fr": "Application Android (Kotlin + Jetpack Compose) pour s'entraîner aux échecs à l'aveugle — drills de visualisation mentale, interface calme, sans streaks ni pression. Phase de tests Play Store bientôt lancée.",
-        "en": "Android app (Kotlin + Jetpack Compose) to train blindfold chess — mental visualization drills, calm UI, no streaks or pressure. Play Store closed testing launching soon."
+        "fr": "App Android (Kotlin + Jetpack Compose) : 7 exercices d'échecs à l'aveugle, Stockfish local (NDK), saisie vocale FR/EN, 141 tests unitaires, CI tests + APK. Publication Play Store en cours.",
+        "en": "Android app (Kotlin + Jetpack Compose): 7 blindfold-chess drills, local Stockfish (NDK), FR/EN voice input, 141 unit tests, CI for tests + APK. Play Store publication in progress."
       },
       "stack": ["Kotlin", "Jetpack Compose", "Android", "Stockfish", "GitHub Actions"],
       "repo_url": "https://github.com/Thomas-L-debug/blindfold-chess-trainer",
@@ -182,12 +203,12 @@
       "video_url": null,
       "image": "assets/projects/blindfold-chess.jpg",
       "badge": {
-        "fr": "Play Store — tests bientôt",
-        "en": "Play Store — testing soon"
+        "fr": "Play Store — publication en cours",
+        "en": "Play Store — publishing in progress"
       },
       "context": {
-        "fr": "Projet personnel né de ma pratique des échecs depuis tout petit : une app qui respecte l'utilisateur. C'est aussi mon terrain d'apprentissage Android natif — Kotlin, Compose, Stockfish embarqué, 136 tests. La phase de test fermé Play Store démarre bientôt.",
-        "en": "A personal project born from chess since childhood: an app that respects the user. It's also my playground for native Android — Kotlin, Compose, embedded Stockfish, 136 tests. Play Store closed testing starts soon."
+        "fr": "Projet personnel né de ma pratique des échecs depuis tout petit : une app qui respecte l'utilisateur. C'est aussi mon terrain d'apprentissage Android natif — Kotlin, Compose, Stockfish embarqué, 141 tests.",
+        "en": "A personal project born from chess since childhood: an app that respects the user. It's also my playground for native Android — Kotlin, Compose, embedded Stockfish, 141 tests."
       }
     },
     {
@@ -254,20 +275,20 @@
       "id": "essais-en-clair",
       "featured": false,
       "title": {
-        "fr": "Essais en Clair — Tests",
-        "en": "Essais en Clair — Testing"
+        "fr": "Essais en Clair",
+        "en": "Essais en Clair"
       },
       "summary": {
-        "fr": "Projet de test utilisateur pour recueillir les retours des premiers testeurs sur une application web.",
-        "en": "User testing project to gather feedback from early testers on a web application."
+        "fr": "Site de test de la plateforme Éclaire : accès simplifié aux essais cliniques, interface Flutter déployée sur Netlify.",
+        "en": "Éclaire test site: simplified access to clinical trials, Flutter interface deployed on Netlify."
       },
-      "stack": ["HTML", "Web"],
+      "stack": ["Flutter", "Dart", "PostgreSQL", "Netlify"],
       "repo_url": null,
-      "demo_url": null,
+      "demo_url": "https://essais-en-clair.netlify.app/",
       "image": null,
       "context": {
-        "fr": "Mettre un prototype devant de vrais utilisateurs m'a rappelé que la technique ne vaut rien sans retour terrain.",
-        "en": "Putting a prototype in front of real users reminded me that tech is worthless without field feedback."
+        "fr": "Livrable public de la mission freelance chez Éclaire : mettre un produit devant de vrais utilisateurs, avec pipeline et déploiement automatisés.",
+        "en": "Public deliverable from the Éclaire freelance mission: putting a product in front of real users, with an automated pipeline and deployment."
       }
     },
     {
@@ -308,11 +329,12 @@
     "video": { "fr": "Vidéo", "en": "Video" },
     "context": { "fr": "Mon regard", "en": "My take" },
     "email": { "fr": "Email", "en": "Email" },
+    "phone": { "fr": "Téléphone", "en": "Phone" },
     "location": { "fr": "Lieu", "en": "Location" },
     "linkedinProfile": { "fr": "Profil LinkedIn", "en": "LinkedIn profile" },
     "contactLead": {
-      "fr": "Disponible à Paris. Je réponds généralement sous 24 h.",
-      "en": "Based in Paris. I usually reply within 24 hours."
+      "fr": "Disponibilité immédiate à Paris / Île-de-France ou en remote. Je réponds généralement sous 24 h.",
+      "en": "Available immediately in Paris / Île-de-France or remote. I usually reply within 24 hours."
     },
     "moreGithub": { "fr": "Autres repos sur GitHub", "en": "More on GitHub" },
     "menu": { "fr": "Menu", "en": "Menu" },
